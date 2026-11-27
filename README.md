@@ -1,0 +1,1 @@
+# jewelry-manufacturing-management-system
