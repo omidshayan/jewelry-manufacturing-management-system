@@ -119,6 +119,19 @@ For companies with multiple branches, branches operate through a shared database
 - Configurable access permissions
 - Interactive reporting and visualization
 
+### Application Architecture & Interfaces
+
+**Visual Workflow and Agent Designer**
+
+![Visual Workflow Designer](screenshots/architecture.png)
+
+**Accounts Management**
+
+![Accounts Management](screenshots/accounts.png)
+
+The screenshots are captured from the Persian-language interface.
+The application also supports English and Pashto.
+
 ### Advanced Gold Inventory Management
 
 The inventory module provides detailed tracking of gold and jewelry materials across different operational categories.
